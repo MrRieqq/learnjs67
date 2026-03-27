@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="assets/js/ggez.js" defer></script>
+</head>
+<body>
+<!--
+<script>
+    import {sayHi} from '/assets/js/ggez.js';
+    document.body.innerHTML = sayHi('John');
+</script>
+-->
+<button id="button">Нажми Alt+Shift+Click на меня!</button>
+<img src="/assets/images/user.jpg" id="ball" style="position: absolute; width:10px;cursor:grab"/>
+<!--
+    <script>
+        // обработчик нажатия мяча за курсором
+        ball.onmousedown = e =>{
+            // функция перемещения мяча за курсором
+            const m = e => {
+                // вычисляем координаты: курсор минус половина размера = центр мяча под курсором
+                ball.style.left = e.pageX - 50 + 'px'; // 50 = width/2
+                ball.style.top = e.pageY - 50 + 'px';} // 50 = height/2
+            // сразу перемещаем мяч в точку первого клика
+            m(e);
+            // вешаем обработчик движения мыши на document
+            document.onmousemove = m;
+            // обработчики отпускания кнопки мыши
+            document.onmouseup = () => document.onmousemove = document.onmousemove = null;
+        }
+    </script>
+    -->
+    <!-- 4.3 События: change,input,cut,copy,paste-->
+    <!-- События change-->
+    <select onchange="console.log(this.value)">
+        <option value="">Выберите что-нибудь</option>
+        <option value="1">Вариант 1</option>
+        <option value="2">Вариант 2</option>
+        <option value="3">Вариант 3</option>
+    </select>
+<!-- События input-->
+    <input type="text" id="input">oninput: <span id="result"></span>
+    <script>
+        input.oninput = function(){
+            result.innerHTML = input.value;
+        }
+    </script>
+    <!-- События cut/copy/paste -->
+    <input type="text" id="input1">
+    <script>
+        input.oncut = input1.oncopy =input.onpaste = function(event) {
+            console.log(event.type + ' - ' + event.clipboardData.getData('text/plain'))
+            return false;
+        };
+    </script>
+    <!-- 4.4 Отправка формы: событие и метод submit -->
+    <form onsubmit="console.log('submit!'); return false">
+        Первый пример: нажмите Enter: <input type="text" value="Текст"><br>
+        Второй пример: нажмите на кнопку "Отправить": <input type="submit" value="Отправить"><br>
+    </form>
+    <!--
+    <script>
+        let form = document.createElement('form');
+        form.action = 'https://www.google.com/search';
+        form.method = 'GET';
+
+        form.innerHTML = '<input name="q" value="cats">';
+        document.body.append(form);
+        form.submit();
+    </script>
+    -->
+ <!-- Страница: DOMContentLoaded, load, beforeunload, unload -->
+    <script>
+        function ready() {
+            console.log('DOM готов');
+            console.log(`Размер изображения: ${img.offsetWidth}x${img.offsetHeight}`);
+        }
+        document.addEventListener('DOMContentLoaded', ready);
+    </script>
+    <img id="img" src="https://preview.redd.it/%D0%BC%D1%83%D1%81%D1%8F-%D1%8D%D1%82%D0%BE-%D1%82%D1%8B-v0-vb4gxpbaxdrg1.png?width=750&format=png&auto=webp&s=c386877c249a209ce0d60b816d8b78e8820dffda">
+    <img id="img" src="https://preview.redd.it/%D0%BC%D1%83%D1%81%D1%8F-%D1%8D%D1%82%D0%BE-%D1%82%D1%8B-v0-vb4gxpbaxdrg1.png?width=750&format=png&auto=webp&s=c386877c249a209ce0d60b816d8b78e8820dffda">
+    <img id="img" src="https://preview.redd.it/%D0%BC%D1%83%D1%81%D1%8F-%D1%8D%D1%82%D0%BE-%D1%82%D1%8B-v0-vb4gxpbaxdrg1.png?width=750&format=png&auto=webp&s=c386877c249a209ce0d60b816d8b78e8820dffda">
+    <img id="img" src="https://preview.redd.it/%D0%BC%D1%83%D1%81%D1%8F-%D1%8D%D1%82%D0%BE-%D1%82%D1%8B-v0-vb4gxpbaxdrg1.png?width=750&format=png&auto=webp&s=c386877c249a209ce0d60b816d8b78e8820dffda">
+    <img id="img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQWnQlz69cUGHX4p7EqBBYr1Bowni-joMD6Q&s">
+    <img id="img" src="https://i.pinimg.com/736x/fb/a2/74/fba27453f6a33c74f898b18fb797ab20.jpg">
+    <img id="img" src="https://i.pinimg.com/736x/c3/08/06/c3080615f3bb2d0bbe0a79ca8e98b455.jpg">
+    <img id="img" src="https://i.pinimg.com/736x/6c/ad/17/6cad17bdf87d1c49a4dfdd62702afabe.jpg">
+    <img id="img" src="https://i.pinimg.com/736x/6c/ad/17/6cad17bdf87d1c49a4dfdd62702afabe.jpg">
+    <img id="img" src="https://i.pinimg.com/736x/49/60/69/49606974b0aed09feaee5b3268f48343.jpg">
+    <img id="img" src="https://i.pinimg.com/originals/48/ea/ac/48eaacb354122e1cb1c331c6b9f4e3ff.png">
+</body>
+</html>
