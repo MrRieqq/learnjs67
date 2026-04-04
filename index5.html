@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="/assets/js/javascript8.js" defer type="module"></script>
+    <link rel="stylesheet" href="/assets/css/stylesheet.css">
+</head>
+<body>
+    <!-- 1.2 Общение между окнами -->
+    <iframe src="#" id="iframe"></iframe>
+
+    <img src="/assets/images/user.jpg" alt="img">
+    <iframe src="#" style="height:80px" name="win" id="iframe1"></iframe>
+
+    <iframe class="clickjacking" src="/"></iframe>
+    <button>Нажмите сюда!</button>
+    <!-- 2.4 File и FileReader -->
+    <input type="file" onchange="showFile(this)">
+    <!-- FileReader -->
+    <input type="file" onchange="readFile(this)">
+
+</body>
+</html>

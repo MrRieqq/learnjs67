@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="assets/js/javasosalka.js" defer></script>
+</head>
+<body>
+<canvas id="canvasElem" width="200" height="200" style=" border: 1px solid"></canvas>
+<input type="button" value="Отправить" onclick="submit()">
+<!-- FormData -->
+<form id="forElem">
+    <input type="text" name="" value="John">
+    <input type="text" name="" value="Smith">
+    <input type="submit">
+</form>
+<!-- Отправка формы с файлом -->
+<form id="formElem1">
+    <input type="text" name="firstname" value="John">
+    Картинка: <input type="file" name="picture" value="image/*">
+    <input type="submit">
+</form>
+<!-- Отправка формы с Blob-данными -->
+<canvas id="canvasElem1" width="100" height="100" style=" border: 1px solid"></canvas>
+<input type="button" value="Отправить" onclick="submit()">
+</body>
+</html>
